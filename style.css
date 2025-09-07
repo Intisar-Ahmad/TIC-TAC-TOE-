@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(177, 162, 27);
+    gap: 10px;
+}
+.head{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 10vh;
+    background-color: rgb(17, 4, 63);
+    color: white;
+    font-size: 30px;
+    font-weight: 700;
+    position: absolute;
+    top: 0px;
+}
+.result{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: auto;
+    height: 30px;
+    font-size: 15px;
+    font-weight: 700;
+    border: 2px solid black;
+    box-sizing: border-box;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    margin-top: 20px;
+}
+.main{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(3,1fr);
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    justify-items: center;
+    width: 500px;
+    height: 500px;
+    /* border: 2px solid black; */
+
+}
+.boxes{
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: calc(500px/3.1);
+    height: calc(500px/3.1);
+    border: 1px solid black;
+    box-sizing: border-box;
+
+}
+.boxes:hover{
+    transform: translate3d(1px,1px,0px);
+}
+.boxes img{
+    width: 100%;
+}
+aside{
+    position: absolute;
+    top: calc(0px + 10vh);
+    left: 0px;
+    height: 100%;
+    width: 100px;
+    background-color: blueviolet;
+    color: white;
+    font-size: larger;
+}
